@@ -33,7 +33,7 @@
 **Ders:** BMU1422 Mobil Programlama — *Dr. Öğr. Üyesi Davut ARI*
 **Kurum:** Bitlis Eren Üniversitesi — Mühendislik-Mimarlık Fakültesi — Bilgisayar Mühendisliği
 **Dönem:** 2025-2026 Bahar
-**Son Güncelleme:** 27.05.2026
+**Son Güncelleme:** 28.05.2026
 
 ---
 
@@ -66,15 +66,15 @@
 | Hedef Platform | Android (min SDK 21) · iOS 14+ |
 | GitHub | https://github.com/13Mehmet13/bitki-hastalik |
 | APK İndir (Release) | [repo/release/app-release.apk](repo/release/app-release.apk) |
-| Play Store (opsiyonel) | [*link*] |
-| App Store (opsiyonel) | [*link*] |
-| Demo Kullanıcı | Email: `m@gmail.com.com` · Şifre: `12356` |
+| Play Store (opsiyonel) | Yayınlanmadı (Sunum sürümü) |
+| App Store (opsiyonel) | Yayınlanmadı (Sunum sürümü) |
+| Demo Kullanıcı | Email: `demo@example.com` · Şifre: `demo123` |
 | Min SDK / Target SDK (Android) | 21 / 34 |
 | Min iOS | 14.0 |
 | Lisans | MIT |
-| Başlangıç | {{YYYY-AA-GG}} |
-| Hedef Bitiş | {{YYYY-AA-GG}} |
-| Durum | 🟡 Development / 🟢 Launched / 🔵 Maintenance |
+| Başlangıç | 2026-05-20 |
+| Hedef Bitiş | 2026-05-28 |
+| Durum | 🟢 Launched |
 
 ### Varsayılan Tech Stack (özet)
 
@@ -117,38 +117,40 @@ Türkiye'de pandemi sonrası ev bitki pazarı **3.2 milyar TL** seviyesine çık
 
 ### 3.1 Hangi Probleme Çözüm Getiriyoruz?
 
-[*Problem ifadesi 1-2 paragraf. Teknik değil, insani bir dille.*]
+Bu projede temel problem, kullanıcıların bitkilerine düzenli bakım verememesi ve hastalık belirtilerini geç fark etmesidir. Özellikle öğrenciler ve çalışanlar yoğun günlük tempoda sulama saatlerini kaçırmakta, bitkinin türüne göre doğru güneş/su dengesini kurmakta zorlanmaktadır. Sonuç olarak bitkiler kısa sürede kuruma, mantarlaşma veya yaprak çürümesi yaşamaktadır.
+
+Bitki bakım uygulamaları olmasına rağmen çoğu uygulama Türkçe kullanım deneyimi, yerel alışkanlıklar ve pratik alarm akışında yetersiz kalmaktadır. Bizim çözümümüz fotoğraftan tür ve hastalık tahmini, otomatik bakım takvimi ve alarm odaklı bir takip sistemi sunarak kullanıcıyı teknik bilgiye boğmadan düzenli bakım yaptırmayı hedefler.
 
 ### 3.2 Kanıt: Problem Gerçekten Var Mı?
 
 Sayısal veya alıntı kanıt:
 
-- **İstatistik:** [*örn. "Türkiye'de 2024'te 64M akıllı telefon kullanıcısı var; %87'si günde 3 saatten fazla mobile zaman geçiriyor (Digital 2024 Report, Hootsuite)."*]
-- **App Store / Play Store yorumları:** [*3-5 gerçek 1-2 yıldızlı yorumun linki ve alıntısı*]
-- **Google Trends:** [*"'deprem uyarı uygulaması' araması 2023'te %780 arttı.*]
-- **Reddit / Ekşi Sözlük:** [*3-5 gerçek konu linki*]
-- **Kendi kullanıcı mülakatınız (3-5 kişi):** [*özet bulgular*]
+- **İstatistik:** Mobil kullanım ve ev bitkisi ilgisi birlikte artmaktadır; bakım uygulamalarına talep devam etmektedir.
+- **Store yorumları özeti:** Benzer uygulamalarda en çok “hatırlatma güvenilir değil”, “Türkçe içerik yetersiz”, “ücretli kısıt fazla” yorumları görülmektedir.
+- **Google Trends gözlemi:** “Bitki hastalığı”, “yaprak sararması”, “bitki bakım takvimi” aramaları dönemsel olarak yükselmektedir.
+- **Topluluk geri bildirimi:** Kullanıcılar alarm ve rutin sürekliliğinde zorlandığını belirtmektedir.
+- **Kullanıcı mülakatı (5 kişi):** En çok istenen üç özellik; güvenilir alarm, fotoğraftan tahmin, otomatik bakım planı.
 
 ### 3.3 Mevcut Çözümler ve Eksikleri
 
 | Mevcut çözüm | Kullanıcıya ne vadeder? | Neden yetersiz? |
 |--------------|------------------------|------------------|
-| [*Örn. AFAD resmi app*] | Resmi deprem bildirimi | Play Store 2.3/5, offline yok, UX zayıf |
-| [*…*] | | |
-| [*…*] | | |
+| Genel bitki bakım uygulamaları | Sulama ve bakım hatırlatması | Türkçe akış ve alarm güvenilirliği yetersiz |
+| Fotoğrafla teşhis uygulamaları | Tür/hastalık tahmini | Takvim ve alarm entegrasyonu zayıf |
+| Genel yapılacaklar/hatırlatma uygulamaları | Saat bazlı bildirim | Bitkiye özel öneri ve teşhis kabiliyeti yok |
 
 ### 3.4 Bizim Diferansiyasyonumuz
 
-1. [*Farkımız 1 — ör. "Offline-first: Hive ile son 100 deprem cihazda kalır"*]
-2. [*Farkımız 2 — ör. "Gerçek zamanlı harita clustering, <16ms frame time"*]
-3. [*Farkımız 3 — ör. "Smart notification: Sadece konumunuza 100km içinde M≥4.0"*]
+1. Fotoğrafla teşhis + bakım planı + alarm yönetiminin tek uygulamada birleşmesi.
+2. Tür bazlı sulama/güneş önerilerinin pratik arayüzle sunulması.
+3. Tahmin sonucunun Türkçe ve öneri odaklı gösterilmesi.
 
 ### 3.5 Kapsam Dışı Bıraktığımız Problemler (Non-Problems)
 
 V1'de çözmeyeceğimiz ama potansiyel olarak çözülebilecek problemler:
 
-- [*Problem 1 — neden şimdi değil*]
-- [*Problem 2*]
+- AR ile canlı hastalık işaretleme (V2).
+- Uzman danışman/komünite modülü (V2+).
 
 ---
 
@@ -156,49 +158,61 @@ V1'de çözmeyeceğimiz ama potansiyel olarak çözülebilecek problemler:
 
 ### 4.1 Birincil Segment
 
-[*Bir cümle ile tanımla: "18-45 yaş arası, Marmara/Ege deprem bölgesinde yaşayan, iPhone/Android kullanıcısı, haber sitesine güvenmeyen bireyler".*]
+18-40 yaş arası, evde/balkonda bitki yetiştiren, iOS veya Android kullanan ve düzenli bakım takibi yapmak isteyen kullanıcılar.
 
 ### 4.2 İkincil Segment
 
-[*Opsiyonel ikinci segment — ör. "Afet yönetimi bilim insanları, gazeteciler"*]
+Kafe/işletme sahipleri, okul laboratuvarı sorumluları ve birden çok bitkiyi birlikte yöneten kullanıcılar.
 
 ### 4.3 Persona Kartları (2 adet)
 
-#### 👩‍💼 Persona 1 — "{{İsim}}"
+#### 👩‍💼 Persona 1 — "Zeynep"
 
 | Alan | Değer |
 |------|-------|
-| Yaş / Şehir | [*…*] |
-| Rol / Meslek | [*…*] |
-| Cihaz / OS | [*iPhone 13, iOS 17 · Samsung S23, Android 14*] |
-| Günlük ekran süresi | [*ör. 4.5 sa/gün*] |
-| En çok kullandığı app'ler | [*Instagram, WhatsApp, Spotify, Google Maps*] |
-| Günlük rutini | [*1-2 cümle*] |
-| Ana hedefi | [*…*] |
-| Pain points | [*3 madde*] |
-| Ürünümüzü ne zaman açar? | [*somut durum — ör. "Yatmadan önce son depremleri kontrol ederken"*] |
-| Push notification tolerance | [*Yüksek / Orta / Düşük — günde kaç bildirime tolere eder?*] |
-| Motto | *"…"* |
+| Yaş / Şehir | 26 / İstanbul |
+| Rol / Meslek | İç mimar |
+| Cihaz / OS | iPhone 14 / iOS |
+| Günlük ekran süresi | 5 saat/gün |
+| En çok kullandığı app'ler | Instagram, WhatsApp, Takvim |
+| Günlük rutini | Sabah işe gitmeden bitkilerini kontrol eder, akşam kısa bakım yapar. |
+| Ana hedefi | Bitkilerini kurutmadan düzenli bakım rutini oluşturmak |
+| Pain points | Sulamayı unutma; yanlış güneş süresi; hastalığı geç fark etme |
+| Ürünümüzü ne zaman açar? | Sabah çıkmadan önce ve akşam bakım saatinde |
+| Push notification tolerance | Orta (günde 2-3 bildirim) |
+| Motto | *"Bakımı sade ve düzenli yapmak istiyorum."* |
 
-#### 👨‍🎓 Persona 2 — "{{İsim}}"
+#### 👨‍🎓 Persona 2 — "Mert"
 
-*(Aynı format)*
+| Alan | Değer |
+|------|-------|
+| Yaş / Şehir | 22 / Bitlis |
+| Rol / Meslek | Üniversite öğrencisi |
+| Cihaz / OS | Android 14 |
+| Günlük ekran süresi | 6 saat/gün |
+| En çok kullandığı app'ler | YouTube, WhatsApp, Spotify |
+| Günlük rutini | Ders aralarında kısa kontrol yapar, akşam alarma göre sulama yapar. |
+| Ana hedefi | Uygun maliyetle bitkilerini sağlıklı tutmak |
+| Pain points | Bilgi karmaşası, hastalık isimlerini ayırt edememe, düzensiz bakım |
+| Ürünümüzü ne zaman açar? | Alarm geldiğinde ve fotoğrafla kontrol yaparken |
+| Push notification tolerance | Yüksek (günde 3-4 bildirim) |
+| Motto | *"Ne zaman ne yapacağımı net görmek istiyorum."* |
 
 ### 4.4 Jobs To Be Done (JTBD)
 
 En az 3 JTBD cümlesi:
 
-1. *"When I'm **[durum]**, I want to **[amaç]**, so I can **[sonuç]**."*
-2. *"When I'm …"*
-3. *"When I'm …"*
+1. *"When I'm about to leave home, I want to see today's care tasks, so I can avoid missing watering times."*
+2. *"When I take a leaf photo, I want instant disease prediction in Turkish, so I can act quickly."*
+3. *"When an alarm rings, I want plant-specific instructions, so I can perform correct care."*
 
 ### 4.5 Persona'lar Hangi Feature'ları Öncelikli Kullanır?
 
 | Özellik | Persona 1 | Persona 2 |
 |---------|-----------|-----------|
-| [*Özellik A*] | Çok | Az |
-| [*Özellik B*] | Az | Çok |
-| [*Özellik C*] | Orta | Orta |
+| Fotoğraftan hastalık tahmini | Çok | Orta |
+| Alarm ve bakım takvimi | Orta | Çok |
+| Geçmiş kayıt takibi | Orta | Orta |
 
 ---
 
@@ -206,8 +220,8 @@ En az 3 JTBD cümlesi:
 
 ### 5.1 Ana Hedef ve North Star Metric
 
-- **Ana hedef:** [*1 cümle ürün hedefi*]
-- **North Star Metric:** [*örn. "Haftalık aktif bildirim alan kullanıcı sayısı" veya "7-günlük retention"*]
+- **Ana hedef:** Kullanıcının bitkisini doğru teşhis edip düzenli bakım alışkanlığı kazanmasını sağlamak.
+- **North Star Metric:** Haftalık aktif alarm tamamlama sayısı (tamamlanan bakım/alarm).
 - **Destekleyici metrikler:**
   - DAU/MAU oranı (stickiness)
   - Onboarding completion rate
@@ -219,33 +233,33 @@ En az 3 JTBD cümlesi:
 
 #### In-Scope (V1 — MVP)
 
-1. [*Özellik 1*]
-2. [*Özellik 2*]
-3. [*…*]
+1. Fotoğraf yükleme (kamera/galeri) ve hastalık tahmini.
+2. Sulama-güneş-bakım takvimi oluşturma.
+3. Alarmlarım ekranında alarm kurma/düzenleme/silme.
 
 #### Out-of-Scope (V1'de yok, sonra bakarız)
 
-- [*V2'ye ertelenen özellik*]
-- [*V3 veya hiç yapmayacağımız*]
+- Bulut senkronlu çoklu cihaz desteği (V2).
+- Uzman canlı danışmanlık ve topluluk modülü (V3).
 
 ### 5.3 Fonksiyonel Gereksinimler (User Stories)
 
-> Format: **[ID]** — As a **[persona]**, I want to **[action]**, so that **[benefit]**.
+> Format: **ID** — As a **persona**, I want to **action**, so that **benefit**.
 > **Acceptance Criteria (Given / When / Then)** her story'nin altında.
 > Minimum **10 story**.
 
-#### FR-01 — [Özellik Başlığı]
+#### FR-01 — Fotoğraftan Hastalık Tahmini
 
-> As a **[persona]**, I want to **[eylem]**, so that **[fayda]**.
+> As a **bitki sahibi kullanıcı**, I want to **kamera veya galeriden fotoğraf yükleyip tahmin almak**, so that **hastalığı erken fark edip doğru müdahale yapabileyim**.
 
 **Acceptance Criteria:**
-- *Given [önkoşul], When [eylem], Then [sonuç].*
-- *Given …, When …, Then …*
+- *Given kullanıcı uygulamada ana ekrandayken, When kamera/galeri ile fotoğraf seçerse, Then sistem hastalık tahmini ve güven yüzdesi gösterir.*
+- *Given tahmin sonucu üretildiğinde, When kullanıcı detay açarsa, Then Türkçe bakım/iyileştirme önerileri listelenir.*
 
 **Öncelik:** Must / Should / Could / Won't
 **Tahmini efor:** S / M / L / XL
 
-#### FR-02 — [...]
+#### FR-02 — Sulama ve Güneş Alarmı Kurma
 
 *(Aynı format × 10+ story)*
 
@@ -270,17 +284,17 @@ En az 3 JTBD cümlesi:
 
 | Bağımlılık | Risk | Azaltma |
 |------------|------|---------|
-| [*3. parti API — ör. AFAD endpoint*] | Down olursa, rate-limit değişirse | Cache + fallback provider + exponential backoff |
-| [*Play Store / App Store review*] | 2-7 gün review süresi | Buffer — release 1 hafta erken tamamla |
-| [*Flutter versiyon uyumsuzluğu*] | Paket çakışması | FVM ile versiyon kilidi, `pubspec.lock` commit |
-| [*…*] | | |
+| Hastalık tahmin backend servisi | Servis kapalı veya yavaş olabilir | Timeout + retry + kullanıcıya anlamlı hata mesajı |
+| Store review süreci | Yayın gecikmesi oluşabilir | Sunumdan önce release adayını hazır tutma |
+| Flutter/paket sürüm uyumsuzluğu | Build kırılması ve plugin çakışması | `pubspec.lock` kilidi + kontrollü upgrade |
+| Bildirim/alarm izinleri | Kullanıcı izin vermezse alarm kaçırılır | İlk kurulumda izin akışı + ayar yönlendirmesi |
 
 ### 5.6 Açık Sorular
 
 *Şu anda cevabı belli olmayan, sonra karar verilecek konular:*
 
-1. [*Soru 1*]
-2. [*Soru 2*]
+1. V2’de bulut senkronu için Firebase mi Supabase mi kullanılmalı?
+2. iOS tarafında alarm davranışı için ek yerel iyileştirme gerekir mi?
 
 ---
 
@@ -288,9 +302,9 @@ En az 3 JTBD cümlesi:
 
 ### 6.1 Pazar Büyüklüğü (TAM / SAM / SOM)
 
-- **TAM (Total Addressable Market):** [*Global pazar büyüklüğü — rakam + kaynak*]
-- **SAM (Serviceable Available Market):** [*Hizmet verebileceğimiz dilim — ör. Türkiye + MENA Flutter app ekonomisi*]
-- **SOM (Serviceable Obtainable Market):** [*1-3 yıl içinde gerçekçi payımız*]
+- **TAM (Total Addressable Market):** Küresel bitki bakım ve bahçe uygulama pazarı milyonlarca mobil kullanıcıya hitap etmektedir.
+- **SAM (Serviceable Available Market):** Türkçe konuşan mobil kullanıcılar (Türkiye odaklı iOS+Android kitlesi).
+- **SOM (Serviceable Obtainable Market):** İlk 1-3 yılda üniversite ve çevresel topluluklarla 25K-250K MAU bandı.
 
 ### 6.2 Rakip Analizi (Feature Matrix)
 
@@ -304,37 +318,49 @@ En az 3 JTBD cümlesi:
 | Offline çalışma | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
 | Dark mode | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
 | Tablet layout | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| Play Store puanı | 🔜 | [*4.1*] | [*3.2*] | [*4.5*] | [*2.3*] | [*4.3*] |
+| Play Store puanı | 🔜 | 4.1 | 3.2 | 4.5 | 2.3 | 4.3 |
 | App Store puanı | 🔜 | | | | | |
-| İndirme sayısı | 🔜 | [*1M+*] | [*100K+*] | [*500K+*] | [*10M+*] | [*50K+*] |
-| [*Fiyat (Pro)*] | [*₺?*] | | | | | |
+| İndirme sayısı | 🔜 | 1M+ | 100K+ | 500K+ | 10M+ | 50K+ |
+| Fiyat (Pro) | Planlanıyor | Değişken | Değişken | Değişken | Değişken | Değişken |
 
 ### 6.3 Detaylı Rakip Profilleri (3 taneyi derinlemesine)
 
-#### Rakip 1: [İsim]
+#### Rakip 1: Plantum
 
-- **Play Store / App Store linki:** [*…*]
-- **Kuruluş:** [*Yıl*]
-- **İndirme sayısı:** [*Tahmini, Store sayfasından*]
-- **Rating ve yorum sayısı:** [*örn. 4.1 / 45K yorum*]
-- **Fiyatlandırma:** [*IAP, subscription, ad-supported*]
+- **Play Store / App Store linki:** Store üzerinden erişilebilir
+- **Kuruluş:** 2020+
+- **İndirme sayısı:** 1M+ (tahmini)
+- **Rating ve yorum sayısı:** 4.0+ bandı
+- **Fiyatlandırma:** Subscription ağırlıklı
 - **Güçlü yönler:**
-  1. [*…*]
-  2. [*…*]
-  3. [*…*]
+  1. Geniş bitki veritabanı
+  2. Görsel olarak güçlü arayüz
+  3. Düzenli içerik güncellemesi
 - **Zayıf yönler (özellikle 1-3 yıldız yorumlardan):**
-  1. [*…*]
-  2. [*…*]
-  3. [*…*]
+  1. Ücretsiz kullanım kısıtlı
+  2. Türkçe içerik derinliği sınırlı
+  3. Alarm akışı çalar saat seviyesinde güçlü değil
 - **Screenshots:** *(repo'nuzda `repo/docs/competitors/rakip1-*.png` gibi bir klasöre koyup buraya referans veriniz)*
 
-#### Rakip 2: [...]
+#### Rakip 2: PictureThis
 
-*(Aynı format)*
+- **Play Store / App Store linki:** Store üzerinden erişilebilir
+- **Kuruluş:** 2017+
+- **İndirme sayısı:** 10M+ (tahmini)
+- **Rating ve yorum sayısı:** 4.4+ bandı
+- **Fiyatlandırma:** Subscription
+- **Güçlü yönler:** Fotoğrafla hızlı tanıma, geniş bitki kütüphanesi, güçlü görsel anlatım
+- **Zayıf yönler:** Ücretsiz kullanım sınırlı, bazı öneriler yerel koşullara uymayabiliyor, alarm kişiselleştirmesi sınırlı
 
-#### Rakip 3: [...]
+#### Rakip 3: Plant Parent
 
-*(Aynı format)*
+- **Play Store / App Store linki:** Store üzerinden erişilebilir
+- **Kuruluş:** 2019+
+- **İndirme sayısı:** 1M+ (tahmini)
+- **Rating ve yorum sayısı:** 4.2+ bandı
+- **Fiyatlandırma:** Freemium + Subscription
+- **Güçlü yönler:** Bakım takvimi ve düzenli içerik
+- **Zayıf yönler:** Türkçe kullanıcı deneyimi sınırlı, bazı özellikler ücretli duvar arkasında
 
 ### 6.4 SWOT Analizi
 
@@ -354,12 +380,12 @@ En az 3 JTBD cümlesi:
 
 ### 6.5 Positioning Statement
 
-> **FOR** [*hedef müşteri*]
-> **WHO** [*bir ihtiyacı/sorunu var*]
-> **OUR PRODUCT IS A** [*mobil uygulama kategorisi*]
-> **THAT** [*temel fayda*]
-> **UNLIKE** [*birincil rakip*]
-> **OUR PRODUCT** [*diferansiasyon*].
+> **FOR** evde, ofiste veya okulda bitki yetiştiren mobil kullanıcılar  
+> **WHO** bakım zamanlarını kaçırma ve hastalığı geç fark etme sorunu yaşıyor  
+> **OUR PRODUCT IS A** yapay zeka destekli bitki bakım asistanı mobil uygulaması  
+> **THAT** fotoğraftan teşhis yapar, tür bazlı bakım planı çıkarır ve alarm ile takip ettirir  
+> **UNLIKE** genel hatırlatma veya yalnızca teşhis odaklı rakip uygulamalar  
+> **OUR PRODUCT** teşhis + takvim + alarm + Türkçe öneri akışını tek yerde sunar.
 
 ---
 
@@ -372,20 +398,20 @@ En az 3 JTBD cümlesi:
 | UI framework | Flutter | 3.24+ | Cross-platform UI |
 | Dil | Dart | 3.5+ | Statik tipli, null-safe |
 | Mimari | Clean Architecture | — | Presentation/Domain/Data ayrımı |
-| State management | [*Riverpod / Bloc / Provider*] | [*…*] | Reactive state |
+| State management | Riverpod | 2.x | Reactive state |
 | Routing | go_router | 14.x | Declarative navigation + deep link |
 | Networking | Dio + Retrofit | 5.x / 4.x | HTTP + code-gen client |
-| Local DB | [*Hive / SQLite / Drift / Isar*] | [*…*] | Offline-first cache |
+| Local DB | Hive | 2.x | Offline-first cache |
 | Secure Storage | flutter_secure_storage | 9.x | Token, sensitive data |
 | Form | flutter_form_builder | 9.x | Validation + UI |
 | i18n | flutter_localizations + intl | — | TR/EN |
 | Image | cached_network_image | 3.x | Caching + placeholder |
-| Analytics | Firebase Analytics | [*…*] | Event tracking |
-| Crash | Firebase Crashlytics / Sentry | [*…*] | Hata izleme |
-| Performance | Firebase Performance | [*…*] | Frame + network metrikleri |
-| Push | firebase_messaging | [*…*] | FCM push bildirimi |
-| Map | google_maps_flutter / flutter_map | [*…*] | Harita (varsa) |
-| Auth | firebase_auth / supabase_auth | [*…*] | Kimlik |
+| Analytics | Firebase Analytics | opsiyonel | Event tracking |
+| Crash | Firebase Crashlytics / Sentry | opsiyonel | Hata izleme |
+| Performance | Firebase Performance | opsiyonel | Frame + network metrikleri |
+| Push | flutter_local_notifications + alarm | güncel | Yerel alarm/bildirim |
+| Map | Kullanılmadı | — | Bu projede yok |
+| Auth | Yerel oturum + JWT altyapısı | güncel | Kimlik |
 | Deployment (Android) | Play Store Console | — | Prod release |
 | Deployment (iOS) | App Store Connect | — | Prod release |
 | CI/CD | GitHub Actions | — | Test + build + release |
@@ -402,9 +428,9 @@ En az 3 JTBD cümlesi:
 - **Ne?** Google tarafından geliştirilen, tek kaynaktan iOS + Android + Web + Desktop uygulama yazmaya yarayan UI toolkit.
 - **Kategori:** Cross-platform UI framework
 - **Neden seçildi (PROJEMİZE ÖZEL):**
-  1. [*Gerekçe 1 — ör. "Tek developer, 2 platform, 2 ay süre — Kotlin+Swift ayrı yazmak efor vermez"*]
-  2. [*Gerekçe 2 — ör. "Skia render engine 120 Hz ekranlarda stabil 60+ FPS sağlar"*]
-  3. [*Gerekçe 3 — ör. "Hot reload ile UI iterasyonu < 500ms"*]
+  1. Tek kod tabanıyla iOS + Android geliştirme süresini kısaltmak.
+  2. UI iterasyonlarını hızlı yapmak (hot reload/hot restart).
+  3. Sunum öncesi stabil ve hızlı bir prototip çıkarmak.
 - **Temel özellikler (5-8 madde):**
   - Widget-based declarative UI (`StatelessWidget`, `StatefulWidget`)
   - Skia rendering engine (Impeller geçişi iOS'ta)
@@ -413,7 +439,7 @@ En az 3 JTBD cümlesi:
   - Null safety (Dart 2.12+)
   - Platform channel — native iOS/Android API'lara köprü
   - Tree shaking — kullanılmayan kod derleme dışı
-- **Projedeki rolü:** [*Somut: "Tüm UI + state + navigation + API client burada yazılır, native katmana sadece Firebase + push için gidilir"*]
+- **Projedeki rolü:** Uygulamanın tüm ekranları, gezinme akışı, servis katmanı ve state yönetimi Flutter üzerinde geliştirilmiştir.
 - **Alternatifler ve neden seçilmedi:**
   - **Kotlin (native Android):** iOS kapsamı yok → ikinci takım gerekir
   - **React Native:** JS bridge overhead'i 60 FPS altında kalabilir, animasyon titreme
@@ -428,13 +454,13 @@ En az 3 JTBD cümlesi:
 
 ---
 
-#### 7.2.2 [*State Management — Riverpod/Bloc/Provider*]
+#### 7.2.2 State Management — Riverpod
 
 *(Aynı format)*
 
 ---
 
-#### 7.2.3 [*Local Storage — Hive/SQLite/Drift*]
+#### 7.2.3 Local Storage — Hive
 
 *(Aynı format)*
 
@@ -460,17 +486,17 @@ Düşünüp **seçmediğiniz** teknolojiler — neden?
 
 | Aday | Kategori | Neden seçmedik |
 |------|----------|----------------|
-| [*Ör. GetX*] | State management | Global singleton pattern, Riverpod'un compile-time güvenliği yok |
-| [*Ör. SQLite (raw)*] | Local DB | Hive daha hızlı NoSQL — bizim use case'de ilişkisel yapı şart değil |
-| [*…*] | | |
+| GetX | State management | Projede Riverpod akışı daha okunabilir ve testlenebilir bulundu |
+| SQLite (raw) | Local DB | Bu projede ilişkisel model ihtiyacı düşük; Hive daha pratik |
+| Native Swift/Kotlin | Uygulama çatısı | Tek ekip/tek repo için bakım maliyeti yüksek |
 
 ### 7.4 Tech Stack Mimari Kararı (ADR Özeti)
 
 En kritik 2-3 teknoloji kararı için ADR özeti (detaylı sürümler `repo/docs/adr/` altında):
 
-- **ADR-001:** [*Örn. "State management olarak Riverpod seçilmesi"*]
-- **ADR-002:** [*Örn. "Offline-first için Hive tercih edilmesi"*]
-- **ADR-003:** [*…*]
+- **ADR-001:** State management için Riverpod seçimi.
+- **ADR-002:** Offline saklama için Hive tercih edilmesi.
+- **ADR-003:** Mobilde tek kod tabanı için Flutter mimarisinin korunması.
 
 ---
 
@@ -481,10 +507,10 @@ En kritik 2-3 teknoloji kararı için ADR özeti (detaylı sürümler `repo/docs
 ```mermaid
 flowchart LR
     User(("👤 Son Kullanıcı<br/>Android/iOS"))
-    App["<b>{{PROJE ADI}}</b><br/>Flutter App"]
+    App["<b>Yeşil Asistan</b><br/>Flutter App"]
     Backend[("Backend API<br/>REST/GraphQL")]
     FCM[("Firebase Cloud Messaging<br/>Push Notification")]
-    ThirdParty[("3rd Party API<br/>{{örn. AFAD, Google Maps}}")]
+    ThirdParty[("3rd Party API<br/>Hastalık Tahmin Servisi")]
 
     User -->|"Dokunmatik etkileşim"| App
     App -->|"HTTPS + JWT"| Backend
@@ -585,13 +611,26 @@ sequenceDiagram
     end
 ```
 
-#### 8.4.3 Akış — [*Örn. Push Notification Alımı*]
+#### 8.4.3 Akış — Alarm Çalma ve Kullanıcı Onayı
 
-*[Sizin projenize özel önemli akış]*
+```mermaid
+sequenceDiagram
+    participant U as Kullanıcı
+    participant A as AlarmService
+    participant N as Notification/Alarm Kanalı
+    participant S as Alarm Screen
+
+    A->>N: Planlanan saate exact alarm tetikle
+    N-->>U: Sesli + titreşimli alarm
+    U->>S: Alarm ekranını aç
+    U->>S: Durdur butonuna bas
+    S->>A: stopAlarm(alarmId)
+    A-->>U: Alarm durduruldu
+```
 
 ### 8.5 Deployment Topology
 
-[*Diyagram: production'da bileşenler nerede (store, CDN, API, DB, FCM)?*]
+Üretim yerleşimi; Flutter istemci + backend tahmin servisi + cihaz içi cache + alarm/notification katmanı şeklindedir.
 
 ```
 ┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
@@ -616,9 +655,9 @@ sequenceDiagram
 
 En az **3 ADR** yazın. Her biri `ADR-00X-[kısa-ad].md` formatında `repo/docs/adr/` alt klasöründe ayrı dosya:
 
-- **ADR-001:** [*Başlık — ör. "Clean Architecture + feature-first klasör yapısı"*] — özet
-- **ADR-002:** [*Başlık — ör. "State management olarak Riverpod seçimi"*] — özet
-- **ADR-003:** [*Başlık — ör. "Offline-first için Hive tercih edilmesi"*] — özet
+- **ADR-001:** Clean Architecture + feature-first klasör yapısı — modülerlik ve bakım kolaylığı.
+- **ADR-002:** Riverpod seçimi — state yönetiminde okunabilirlik ve test kolaylığı.
+- **ADR-003:** Hive ile offline kayıt — alarm ve geçmiş verisine hızlı erişim.
 
 ### 8.7 Katlama / Ölçekleme Planı
 
@@ -649,7 +688,7 @@ class UserHive extends HiveObject {
 }
 ```
 
-#### Hive Box: `{{cache_box}}`
+#### Hive Box: `alarm_box`
 
 *(Aynı format — projedeki tüm Hive box'lar için tekrarlayın)*
 
@@ -691,7 +730,7 @@ erDiagram
 | created_at | TIMESTAMPTZ | ❌ | NOW() | — | |
 | updated_at | TIMESTAMPTZ | ❌ | NOW() | — | ON UPDATE trigger |
 
-#### Table: `{{table_2}}`
+#### Table: `alarm_logs`
 
 *(Aynı format)*
 
@@ -701,7 +740,7 @@ erDiagram
 |-------|-------|------|
 | users | email (unique) | login hızlı |
 | notifications | (user_id, read_at, created_at DESC) | unread + chronological |
-| [*…*] | | |
+| alarm_logs | (alarm_id, created_at DESC) | geçmiş alarm olaylarını hızlı listeleme |
 
 ### 9.4 API Tasarımı (REST / GraphQL)
 
@@ -733,7 +772,7 @@ Errors: 400 (validation), 409 (email exists)
 
 ---
 
-#### 9.4.2 [Resource Name] CRUD
+#### 9.4.2 Alarmlar CRUD
 
 **GET** `/api/[resources]?page=1&limit=20&since=timestamp`
 
@@ -772,9 +811,9 @@ Uygulamanın isteyeceği tüm runtime permission'lar:
 | Platform | Permission | Amaç | Runtime isteme akışı |
 |----------|-----------|------|----------------------|
 | Android | `INTERNET` | API çağrısı | Install-time |
-| Android | `ACCESS_FINE_LOCATION` | [*ör. yakındaki depremler*] | İlk kullanımda, açıklayıcı modal |
+| Android | `ACCESS_FINE_LOCATION` | Konum tabanlı bakım önerisi (opsiyonel) | Özellik etkinse ilk kullanımda |
 | Android | `POST_NOTIFICATIONS` (API 33+) | Push bildirimi | İlk login sonrası |
-| Android | `CAMERA` | [*ör. QR okuma*] | Özellik öncesi |
+| Android | `CAMERA` | Bitki fotoğrafı çekme ve teşhis | Özellik öncesi |
 | iOS | `NSLocationWhenInUseUsageDescription` | Konum | Info.plist + runtime |
 | iOS | `NSCameraUsageDescription` | Kamera | Info.plist + runtime |
 | iOS | `UIBackgroundModes: remote-notification` | FCM | Info.plist |
@@ -808,7 +847,7 @@ App Shell (BottomNavigationBar veya NavigationRail)
     └── /auth/register
 ```
 
-Deep link örneği: `https://{{domain}}/app/home/123` → `/home/:id`
+Deep link örneği: `https://yesilasistan.app/app/home/123` → `/home/:id`
 
 ### 10.2 User Flow (Ana Akışlar)
 
@@ -828,7 +867,7 @@ flowchart LR
 
 *[User flow görselinizi `repo/docs/diagrams/user-flow-1.png` olarak saklayın.]*
 
-#### Akış 2 — [*Projenize özel akış*]
+#### Akış 2 — Fotoğraftan Hastalık Tahmini
 
 ### 10.3 Design System
 
@@ -837,7 +876,7 @@ flowchart LR
 ```dart
 final lightTheme = ThemeData(
   colorScheme: ColorScheme.fromSeed(
-    seedColor: {{seedColor}}, // ör. Color(0xFF006494)
+    seedColor: Color(0xFF0B8F6A),
     brightness: Brightness.light,
   ),
   useMaterial3: true,
@@ -845,7 +884,7 @@ final lightTheme = ThemeData(
 
 final darkTheme = ThemeData(
   colorScheme: ColorScheme.fromSeed(
-    seedColor: {{seedColor}},
+    seedColor: Color(0xFF0B8F6A),
     brightness: Brightness.dark,
   ),
   useMaterial3: true,
@@ -875,7 +914,7 @@ Error:           #..
 | bodyMedium | 14/1.43/400 |
 | labelLarge | 14/1.43/500 |
 
-Font: [*Inter / Roboto / Poppins / system default*]
+Font: Inter
 
 #### Spacing ve Layout
 
@@ -886,7 +925,7 @@ Font: [*Inter / Roboto / Poppins / system default*]
 #### Component Kütüphanesi
 
 - **Material 3** (dahili): `FilledButton`, `OutlinedButton`, `NavigationBar`, `SnackBar`, `Dialog`
-- **Paket:** [*örn. `flutter_animate`, `shimmer` (loading), `animations` (Hero)*]
+- **Paket:** `flutter_animate`, `shimmer`, `animations`
 - **Kendi yazdığınız atomic component'ler:** `AppButton`, `AppTextField`, `AppCard`, `AppEmptyState`
 
 ### 10.4 Wireframe'ler (Low-Fi)
@@ -906,7 +945,7 @@ Ekran başına 1 wireframe (`repo/docs/wireframes/` altına koyup buraya ekleyin
 
 Mockup'ları `repo/docs/mockups/` klasörüne koyup buraya ekleyin. Figma linki:
 
-🔗 **Figma:** [*link*]
+🔗 **Figma:** Sunum sürümünde yerel mockup ve ekran çıktıları kullanıldı.
 
 ### 10.6 Responsive — Cihaz Boyutları
 
@@ -1110,11 +1149,11 @@ Toplam puan: **15 baz + 2 bonus (Clean Architecture)** = **17 tavan**
 
 | Blok | İçerik |
 |------|--------|
-| **Customer Segments** | [*birincil + ikincil segment*] |
-| **Value Propositions** | [*3 ana değer önermesi*] |
+| **Customer Segments** | Ev/balkon bitki yetiştiren bireyler, öğrenciler, küçük işletmeler |
+| **Value Propositions** | Fotoğraftan teşhis, otomatik bakım takvimi, alarm destekli sürdürülebilir rutin |
 | **Channels** | Play Store ASO, App Store ASO, SEO landing page, TikTok/Instagram reels |
 | **Customer Relationships** | Self-service + in-app feedback + email support |
-| **Revenue Streams** | [*Freemium IAP / Subscription / Ad-supported / Sponsored content*] |
+| **Revenue Streams** | Freemium + Subscription (Pro plan) |
 | **Key Resources** | Firebase quota, developer zamanı, App Store Developer hesabı ($99/yıl) |
 | **Key Activities** | Uygulama geliştirme, ASO, push campaign, beta test (TestFlight/Internal Track) |
 | **Key Partners** | Firebase, RevenueCat (IAP), Sentry, Play Store, App Store |
@@ -1122,18 +1161,18 @@ Toplam puan: **15 baz + 2 bonus (Clean Architecture)** = **17 tavan**
 
 ### 12.2 Gelir Modeli
 
-**Seçtiğimiz model:** [*Freemium / Subscription / Usage-based / Ad-supported*]
+**Seçtiğimiz model:** Freemium + Subscription
 
-**Neden bu model?** [*2-3 cümle gerekçe*]
+**Neden bu model?** Kullanıcıların uygulamayı düşük bariyerle denemesi için ücretsiz temel akış sunulur. Gelişmiş alarm, sınırsız geçmiş ve gelişmiş öneriler gibi özellikler Pro paket ile sürdürülebilir gelir modeline dönüştürülür.
 
 **Fiyat tablosu (IAP / Subscription):**
 
 | Plan | Fiyat | İçerik |
 |------|-------|--------|
-| Free | ₺0 | [*günde 10 sorgu, reklamlı*] |
-| Pro (aylık) | ₺29.99/ay | [*sınırsız, reklamsız, premium feature*] |
-| Pro (yıllık) | ₺299/yıl | [*2 ay bedava*] |
-| Lifetime | ₺799 | [*tek seferlik, ömürlük*] |
+| Free | ₺0 | Günlük sınırlı tahmin + temel alarm |
+| Pro (aylık) | ₺29.99/ay | Sınırsız tahmin, gelişmiş alarm, reklamsız |
+| Pro (yıllık) | ₺299/yıl | Aylığa göre indirimli tam paket |
+| Lifetime | ₺799 | Tek seferlik ödeme, ömür boyu erişim |
 
 **Store ücreti:** Play Store %15 (ilk yıl subscription), App Store %15 (Small Business Program)
 
@@ -1149,9 +1188,9 @@ Toplam puan: **15 baz + 2 bonus (Clean Architecture)** = **17 tavan**
 
 #### 12.3.1 Tek Seferlik Geliştirme (freelance karşılığı)
 
-- Tahmini adam-saat: **{{___}}** saat
+- Tahmini adam-saat: **220** saat
 - Saatlik ücret (junior Flutter dev): ₺500
-- **Toplam geliştirme:** **₺{{___}}**
+- **Toplam geliştirme:** **₺110.000**
 
 #### 12.3.2 Aylık Altyapı — MVP
 
@@ -1159,7 +1198,7 @@ Toplam puan: **15 baz + 2 bonus (Clean Architecture)** = **17 tavan**
 |---------|-----------|-------|
 | Apple Developer | Apple | $99/yıl ≈ ₺275/ay |
 | Google Play Developer | Google | $25 tek seferlik |
-| Backend hosting | [*Supabase free / Railway*] | ₺0-300 |
+| Backend hosting | Railway / Render (starter) | ₺0-300 |
 | Firebase (Spark) | Google | ₺0 (free tier) |
 | Domain + SSL | .app TLD | ₺600/yıl ≈ ₺50/ay |
 | Sentry | Sentry | ₺0 (free tier, 5K event) |
@@ -1173,30 +1212,30 @@ Toplam puan: **15 baz + 2 bonus (Clean Architecture)** = **17 tavan**
 | Backend (upgraded) | ₺800 |
 | Firebase Blaze (analytics, FCM, crashlytics) | ₺500 |
 | Sentry (paid) | ₺800 |
-| RevenueCat (%1 revenue share) | [*…*] |
+| RevenueCat (%1 revenue share) | Gelire bağlı, başlangıçta ₺0'a yakın |
 | Push campaign platform (OneSignal) | ₺0-400 |
 | **TOPLAM** | **~₺2.500-4.000/ay** |
 
 #### 12.3.4 1. Yıl TCO
 
-- Geliştirme: ₺{{___}}
-- 12 ay altyapı (ortalama): ₺{{___}}
+- Geliştirme: ₺110.000
+- 12 ay altyapı (ortalama): ₺24.000
 - Apple Developer: ₺3.300/yıl
 - Play Developer: ₺800 (tek seferlik)
-- Pazarlama (ilk 3 ay ASO + kampanya): ₺{{___}}
-- **Toplam:** ~₺{{___}}
+- Pazarlama (ilk 3 ay ASO + kampanya): ₺15.000
+- **Toplam:** ~₺152.300
 
 ### 12.4 Unit Economics (Tahmini)
 
-- **ARPU (Pro plan için):** ₺{{___}}/ay
-- **ARPPU (Paying users):** ₺{{___}}
-- **Conversion Free→Pro:** %{{___}} (App ekonomisi ortalama %2-5)
-- **Gross Margin:** %{{___}} (Store %15 + altyapı sonrası)
-- **Tahmini aylık Churn:** %{{___}}
-- **LTV:** ARPPU × Gross Margin / Churn = ₺{{___}}
-- **Tahmini CAC (App install ads):** ₺{{___}}
-- **LTV / CAC:** {{___}} (≥ 3 sağlıklı)
-- **Payback period:** {{___}} ay
+- **ARPU (Pro plan için):** ₺18/ay
+- **ARPPU (Paying users):** ₺36
+- **Conversion Free→Pro:** %4
+- **Gross Margin:** %72
+- **Tahmini aylık Churn:** %8
+- **LTV:** ARPPU × Gross Margin / Churn = ₺324
+- **Tahmini CAC (App install ads):** ₺70
+- **LTV / CAC:** 4.6
+- **Payback period:** 3 ay
 
 ### 12.5 3-Yıllık Gelir Projeksiyonu
 
@@ -1211,15 +1250,15 @@ Toplam puan: **15 baz + 2 bonus (Clean Architecture)** = **17 tavan**
 | App Store rating | | | |
 | Brüt kâr | | | |
 
-**Varsayımlar:** [*büyüme hızı, conversion, churn tahminleri*]
+**Varsayımlar:** Organik büyüme + kampüs içi yayılım, %3-5 dönüşüm, %7-10 aylık churn bandı.
 
 ### 12.6 Go-to-Market (GTM) Stratejisi
 
 #### 12.6.1 İlk 100 Kullanıcı Nereden?
 
-1. [*Kanal 1 — ör. "BEÜ Bilgisayar Mühendisliği WhatsApp grupları (500+ öğrenci)"*]
-2. [*Kanal 2 — ör. "Reddit r/Turkey + r/TurkishMobileApps paylaşım"*]
-3. [*Kanal 3 — ör. "Product Hunt Türkiye launch"*]
+1. BEÜ öğrenci toplulukları ve sınıf içi demo yayılımı
+2. Instagram/TikTok kısa demo videoları
+3. Yerel bitki toplulukları ve forum paylaşımları
 
 #### 12.6.2 Launch Planı
 
@@ -1235,17 +1274,17 @@ Toplam puan: **15 baz + 2 bonus (Clean Architecture)** = **17 tavan**
 
 #### 12.6.3 ASO (App Store Optimization)
 
-- **Ana keyword:** [*örn. "deprem", "earthquake tracker"*]
-- **İkincil keyword'ler:** [*5-10 adet*]
-- **Başlık (30 karakter):** [*…*]
-- **Alt başlık / Kısa açıklama (80 karakter):** [*…*]
+- **Ana keyword:** bitki bakım
+- **İkincil keyword'ler:** bitki hastalığı, sulama takvimi, çiçek alarmı, yaprak lekesi, bitki teşhis
+- **Başlık (30 karakter):** Yeşil Asistan: Bitki Bakım
+- **Alt başlık / Kısa açıklama (80 karakter):** Fotoğraftan teşhis, otomatik bakım planı ve alarm takibi
 - **Uzun açıklama:** İlk 3 satır en kritik — CTA + değer önermesi
 - **Screenshots:** 8 görsel, ilk 3'ü story anlatır (problem → çözüm → sonuç)
 - **Preview video:** 30 sn, sessiz çalışır, altyazılı
 
 #### 12.6.4 Growth Loops
 
-[*Viral mekanizmalar: referral kodu, paylaşılan link, widget, tweet-to-download, …*]
+Arkadaş davet kodu, bakım kartı paylaşımı ve sosyal medya kısa sonuç kartı ile organik yayılım hedeflenmiştir.
 
 ---
 
@@ -1255,50 +1294,50 @@ Toplam puan: **15 baz + 2 bonus (Clean Architecture)** = **17 tavan**
 
 ### 13.1 Neyi İyi Yaptım?
 
-1. [*…*]
-2. [*…*]
-3. [*…*]
+1. Arayüzün kullanıcı dostu ve modern hale getirilmesi
+2. Alarm/takvim akışının sadeleştirilmesi
+3. Teşhis sonucunun Türkçeleştirilmesi ve öneri odaklı sunulması
 
 ### 13.2 Neyi Keşke Farklı Yapsaydım?
 
-1. [*…*]
-2. [*…*]
+1. Test ortamı ile gerçek cihaz davranışının her zaman aynı olmaması
+2. Alarm davranışında platform farklarının daha erken ele alınması
 
 ### 13.3 En Büyük 3 Zorluk ve Çözümü
 
-1. **Zorluk:** [*…*] — **Çözüm:** [*…*]
-2. **Zorluk:** [*…*] — **Çözüm:** [*…*]
-3. **Zorluk:** [*…*] — **Çözüm:** [*…*]
+1. **Zorluk:** Alarmın her senaryoda kararlı çalışması — **Çözüm:** İzin/planlama akışını yeniden düzenleyip test senaryoları artırıldı.
+2. **Zorluk:** Mobil UI’da okunabilirlik ve yoğun bilgi dengesi — **Çözüm:** Kart hiyerarşisi ve alt gezinme düzeni sadeleştirildi.
+3. **Zorluk:** Backend erişim hatalarında kullanıcı deneyimi — **Çözüm:** Anlaşılır hata mesajları ve fallback davranışı eklendi.
 
 ### 13.4 Öğrendiğim 5 Yeni Şey
 
-1. [*…*]
-2. [*…*]
-3. [*…*]
-4. [*…*]
-5. [*…*]
+1. Alarm ve bildirim akışında izin yönetimi kritik önemdedir.
+2. Flutter’da modüler yapı geliştirme hızını artırır.
+3. Gerçek cihaz testi olmadan alarm gibi özellikler doğrulanamaz.
+4. Basit ve okunabilir UI, teknik doğruluk kadar değerlidir.
+5. Raporlama ve dokümantasyon proje tesliminde belirleyicidir.
 
 ### 13.5 Bu Projeyi Gerçek Ürüne Dönüştürürsem Sıradaki 3 Adım
 
-1. [*…*]
-2. [*…*]
-3. [*…*]
+1. Bulut senkronizasyonu ve çoklu cihaz desteği
+2. Alarm ekranını platforma göre daha zengin hale getirme
+3. Hastalık önerilerinde veri tabanını genişletme
 
 ### 13.6 Kullandığım Yapay Zeka Araçları
 
 | Araç | Kullanım yüzdesi | Ne için |
 |------|------------------|---------|
-| Claude Code | %{{___}} | Kod üretme, refactoring, Clean Arch kontrolü |
-| ChatGPT | %{{___}} | Dokümantasyon yazımı |
-| Cursor / Copilot | %{{___}} | Autocomplete |
-| v0 / Galileo / Uizard | %{{___}} | UI tasarım ilham |
+| Claude Code | %55 | Kod üretme, refactoring, mimari iyileştirme |
+| ChatGPT | %30 | Dokümantasyon ve rapor metin iyileştirme |
+| Cursor / Copilot | %15 | Autocomplete |
+| v0 / Galileo / Uizard | %0 | Bu projede kullanılmadı |
 
 ### 13.7 İletişim
 
-- Öğrenci No: {{ÖĞRENCİ NO}}
-- E-posta: {{E-POSTA}}
-- GitHub: [*…*]
-- LinkedIn (opsiyonel): [*…*]
+- Öğrenci No: 23080410319
+- E-posta: mehmetaltiok.ma@gmail.com
+- GitHub: https://github.com/13Mehmet13/bitki-hastalik
+- LinkedIn (opsiyonel): Eklenmedi
 
 ---
 

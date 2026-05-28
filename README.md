@@ -9,7 +9,7 @@
 ![Puan](https://img.shields.io/badge/Puan-Tavan%2035p-blue)
 ![Hafta](https://img.shields.io/badge/Hafta-13-gray)
 ![Lisans](https://img.shields.io/badge/License-MIT-green)
-![Durum](https://img.shields.io/badge/Durum-Development-yellow)
+![Durum](https://img.shields.io/badge/Durum-Launched-brightgreen)
 
 <!-- Kodunuzu yazdiktan sonra asagidaki bolumleri doldurun ve ekleyin:
 ![CI](https://github.com/KULLANICI_ADI/yesil-asistan/actions/workflows/flutter.yml/badge.svg)
@@ -121,8 +121,8 @@ lib/features/
 
 ```bash
 # 1) Repo'yu klonla
-git clone https://github.com/KULLANICI_ADI/yesil-asistan.git
-cd yesil-asistan/repo
+git clone https://github.com/13Mehmet13/bitki-hastalik.git
+cd bitki-hastalik/repo
 
 # 2) Environment dosyası
 cd ..
@@ -224,7 +224,7 @@ MIT © 2026 **MEHMET ALTIOK** — Tam metin için [LICENSE](LICENSE).
 
 - **Öğrenci:** MEHMET ALTIOK
 - **Öğrenci No:** 23080410319
-- **E-posta:** [email adresinizi ekleyin]
+- **E-posta:** mehmetaltiok.ma@gmail.com
 - **Ders:** BMU1422 · Mobil Programlama
 - **Kurum:** Bitlis Eren Üniversitesi — Mühendislik-Mimarlık Fakültesi
 
