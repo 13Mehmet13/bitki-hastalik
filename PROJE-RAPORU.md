@@ -29,11 +29,11 @@
 
 **Öğrenci:** MEHMET ALTIOK
 **Öğrenci No:** 23080410319
-**E-posta:** [email adresinizi ekleyin]
+**E-posta:** mehmetaltiok.ma@gmail.com
 **Ders:** BMU1422 Mobil Programlama — *Dr. Öğr. Üyesi Davut ARI*
 **Kurum:** Bitlis Eren Üniversitesi — Mühendislik-Mimarlık Fakültesi — Bilgisayar Mühendisliği
 **Dönem:** 2025-2026 Bahar
-**Son Güncelleme:** {{GG.AA.YYYY}}
+**Son Güncelleme:** 27.05.2026
 
 ---
 
@@ -64,11 +64,11 @@
 | Slogan (1 cümle) | "Bitkinin fotoğrafını çek, bakım takvimi otomatik kurulsun." |
 | Kategori | C — Lifestyle / Education |
 | Hedef Platform | Android (min SDK 21) · iOS 14+ |
-| GitHub | https://github.com/{{KULLANICI_ADI}}/yesil-asistan |
+| GitHub | https://github.com/13Mehmet13/bitki-hastalik |
 | APK İndir (Release) | [repo/release/app-release.apk](repo/release/app-release.apk) |
 | Play Store (opsiyonel) | [*link*] |
 | App Store (opsiyonel) | [*link*] |
-| Demo Kullanıcı | Email: `demo@example.com` · Şifre: `demo123` |
+| Demo Kullanıcı | Email: `m@gmail.com.com` · Şifre: `12356` |
 | Min SDK / Target SDK (Android) | 21 / 34 |
 | Min iOS | 14.0 |
 | Lisans | MIT |
